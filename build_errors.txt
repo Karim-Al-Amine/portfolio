@@ -1,0 +1,8 @@
+
+> portfolio@0.0.0 build
+> tsc -b && vite build
+
+src/components/About.tsx(79,49): error TS2353: Object literal may only specify known properties, and 'm' does not exist in type 'Properties<string | number, string & {}>'.
+src/components/Education.tsx(29,66): error TS2353: Object literal may only specify known properties, and 'm' does not exist in type 'Properties<string | number, string & {}>'.
+src/components/Education.tsx(62,66): error TS2353: Object literal may only specify known properties, and 'm' does not exist in type 'Properties<string | number, string & {}>'.
+src/components/Header.tsx(2,1): error TS6133: 'motion' is declared but its value is never read.
