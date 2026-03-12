@@ -27,7 +27,7 @@ const Hero = () => {
               <a href="#contact" className="btn btn-primary" style={{ padding: '1rem 2rem', fontSize: '1.1rem' }}>
                 Let's Talk <ArrowRight size={20} />
               </a>
-              <a href="/cv.docx" download="Karim_Al_Amine_CV.docx" className="btn btn-outline" style={{ padding: '1rem 2rem', fontSize: '1.1rem', borderColor: 'rgba(255,255,255,0.2)' }}>
+              <a href={`${import.meta.env.BASE_URL}cv.docx`} download="Karim_Al_Amine_CV.docx" className="btn btn-outline" style={{ padding: '1rem 2rem', fontSize: '1.1rem', borderColor: 'rgba(255,255,255,0.2)' }}>
                 Download CV <Download size={20} />
               </a>
             </div>

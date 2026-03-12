@@ -78,7 +78,7 @@ const Education = () => {
                 Successfully completed a rigorous internship program focusing on administrative support, calendar management, and cross-timezone coordination.
               </p>
               <a 
-                href="/certificate.pdf" 
+                href={`${import.meta.env.BASE_URL}certificate.pdf`} 
                 target="_blank" 
                 rel="noreferrer" 
                 className="btn btn-primary"

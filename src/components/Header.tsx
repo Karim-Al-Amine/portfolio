@@ -60,7 +60,7 @@ const Header = () => {
         </nav>
 
         <a
-          href="/cv.docx"
+          href={`${import.meta.env.BASE_URL}cv.docx`}
           download="Karim_Al_Amine_CV.docx"
           className="btn btn-outline"
           style={{ padding: '0.5rem 1rem', fontSize: '0.9rem' }}
