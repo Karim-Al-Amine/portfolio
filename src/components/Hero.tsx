@@ -4,8 +4,8 @@ import { ArrowRight, Download } from 'lucide-react';
 const Hero = () => {
   return (
     <section id="home" className="section" style={{ minHeight: '100vh', display: 'flex', alignItems: 'center', paddingTop: '100px' }}>
-      <div className="container" style={{ textAlign: 'center' }}>
-        <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center' }}>
+      <div className="container" style={{ textAlign: 'left' }}>
+        <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'start', justifyContent: 'center' }}>
           
           <motion.div
             initial={{ opacity: 0, y: -20 }}
@@ -13,17 +13,17 @@ const Hero = () => {
             transition={{ duration: 0.8 }}
             style={{ maxWidth: '800px' }}
           >
-            <h2 style={{ fontSize: '1.25rem', color: '#6366f1', letterSpacing: '2px', textTransform: 'uppercase', marginBottom: '1rem', fontWeight: 600 }}>
-              Welcome to my portfolio
-            </h2>
-            <h1 style={{ fontSize: '4.5rem', marginBottom: '1.5rem', lineHeight: 1.1 }}>
+            <h1 style={{ fontSize: '4.5rem', }}>
               <span className="gradient-text">Karim Al Amine</span>
             </h1>
+            <p style={{ fontSize: '1.25rem', color: '#ffe9b3ff', marginTop: '-1em',marginLeft: 'auto', marginRight: 'auto', maxWidth: '600px' }}>
+              Inspiring thought through every word taught.
+            </p>
             <p style={{ fontSize: '1.25rem', color: '#adb5bd', marginBottom: '2.5rem', marginLeft: 'auto', marginRight: 'auto', maxWidth: '600px' }}>
               Educator | Proofreader | Ghostwriter | Writer
             </p>
             
-            <div style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap', justifyContent: 'center' }}>
+            <div style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap', justifyContent: 'start' }}>
               <a href="#contact" className="btn btn-primary" style={{ padding: '1rem 2rem', fontSize: '1.1rem' }}>
                 Let's Talk <ArrowRight size={20} />
               </a>

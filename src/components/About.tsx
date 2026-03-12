@@ -4,17 +4,17 @@ import { BookOpen, Monitor, PenTool } from 'lucide-react';
 const About = () => {
   const cards = [
     {
-      icon: <BookOpen size={32} color="#6366f1" />,
+      icon: <BookOpen size={32} color="#f5ec72ff" />,
       title: 'Educator',
       description: 'Dedicated to supporting and inspiring young minds through engaging, thoughtful instruction.'
     },
     {
-      icon: <Monitor size={32} color="#8b5cf6" />,
+      icon: <Monitor size={32} color="#81dbd6ff" />,
       title: 'Virtual Assistant',
       description: 'Providing comprehensive administrative, scheduling, and project coordination support.'
     },
     {
-      icon: <PenTool size={32} color="#ec4899" />,
+      icon: <PenTool size={32} color="#e28e34ff" />,
       title: 'Writer & Proofreader',
       description: 'Ensuring clarity, precision, and impact in written communication.'
     }

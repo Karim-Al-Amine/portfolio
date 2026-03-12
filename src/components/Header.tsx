@@ -28,14 +28,14 @@ const Header = () => {
       style={{
         backdropFilter: scrolled ? 'blur(12px)' : 'none',
         WebkitBackdropFilter: scrolled ? 'blur(12px)' : 'none',
-        backgroundColor: scrolled ? 'rgba(15, 17, 21, 0.8)' : 'transparent',
+        backgroundColor: scrolled ? 'rgba(21, 17, 15, 0.3)' : 'transparent',
         borderBottom: scrolled ? '1px solid rgba(255, 255, 255, 0.1)' : 'none',
         padding: scrolled ? '1rem 0' : '1.5rem 0',
       }}
     >
       <div className="container" style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
         <a href="#home" style={{ fontSize: '1.5rem', fontWeight: 700, color: '#f8f9fa' }}>
-          KA<span style={{ color: '#6366f1' }}>.</span>
+          KA<span style={{ color: '#ffda76ff' }}>.</span>
         </a>
 
         <nav style={{ display: 'flex', gap: '2rem' }}>

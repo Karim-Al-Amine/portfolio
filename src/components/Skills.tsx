@@ -50,9 +50,9 @@ const Skills = () => {
                   <span 
                     key={skill}
                     style={{
-                      background: 'rgba(99, 102, 241, 0.1)',
+                      background: 'rgba(241, 189, 99, 0.1)',
                       color: '#e2e8f0',
-                      border: '1px solid rgba(99, 102, 241, 0.2)',
+                      border: '1px solid rgba(241, 165, 99, 0.2)',
                       padding: '0.5rem 1rem',
                       borderRadius: '50px',
                       fontSize: '0.9rem',
@@ -60,11 +60,11 @@ const Skills = () => {
                       cursor: 'default'
                     }}
                     onMouseEnter={(e) => {
-                      e.currentTarget.style.background = 'rgba(99, 102, 241, 0.3)';
+                      e.currentTarget.style.background = 'rgba(241, 179, 99, 0.3)';
                       e.currentTarget.style.transform = 'translateY(-2px)';
                     }}
                     onMouseLeave={(e) => {
-                      e.currentTarget.style.background = 'rgba(99, 102, 241, 0.1)';
+                      e.currentTarget.style.background = 'rgba(241, 146, 99, 0.1)';
                       e.currentTarget.style.transform = 'translateY(0)';
                     }}
                   >

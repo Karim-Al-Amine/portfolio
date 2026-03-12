@@ -2,20 +2,20 @@
 
 :root {
   /* Color Palette - Elegant Dark Theme */
-  --bg-primary: #0f1115;
-  --bg-secondary: #1a1d24;
-  --bg-tertiary: #252a34;
+  --bg-primary: #15120f;
+  --bg-secondary: #241d1a;
+  --bg-tertiary: #342825;
   
   --text-primary: #f8f9fa;
   --text-secondary: #adb5bd;
   --text-muted: #6c757d;
   
-  --accent-primary: #6366f1; /* Indigo */
-  --accent-secondary: #8b5cf6; /* Violet */
-  --accent-glow: rgba(99, 102, 241, 0.4);
+  --accent-primary: #ffe298; 
+  --accent-secondary: #ce945b; 
+  --accent-glow: rgba(241, 203, 99, 0.4);
   
   --border-color: rgba(255, 255, 255, 0.1);
-  --glass-bg: rgba(26, 29, 36, 0.7);
+  --glass-bg: rgba(36, 29, 26, 0.7);
   --glass-border: rgba(255, 255, 255, 0.08);
 
   /* Typography */
@@ -128,11 +128,11 @@ a:hover {
 .btn-primary {
   background: linear-gradient(135deg, var(--accent-primary), var(--accent-secondary));
   color: white;
-  box-shadow: 0 4px 15px rgba(99, 102, 241, 0.3);
+  box-shadow: 0 4px 15px rgba(241, 179, 99, 0.3);
 }
 
 .btn-primary:hover {
-  box-shadow: 0 6px 20px rgba(99, 102, 241, 0.5);
+  box-shadow: 0 6px 20px rgba(241, 161, 99, 0.5);
   transform: translateY(-2px);
   color: white;
 }
@@ -146,7 +146,7 @@ a:hover {
 .btn-outline:hover {
   border-color: var(--accent-primary);
   color: var(--accent-primary);
-  background: rgba(99, 102, 241, 0.05);
+  background: rgba(241, 175, 99, 0.05);
 }
 
 /* Animations */
@@ -185,4 +185,29 @@ a:hover {
   .grid-cols-2, .grid-cols-3, .grid-cols-4 {
     grid-template-columns: 1fr;
   }
+}
+
+#home {
+  position: relative;
+  overflow: hidden;
+}
+
+#home::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url('./assets/bg.jpg');
+  background-size: 110%;
+  background-position: 0%;
+  filter: blur(3px);
+  transform: scale(1.1); /* prevents blur edges */
+  z-index: -1;
+}
+
+#home::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.35);
+  z-index: -1;
 }

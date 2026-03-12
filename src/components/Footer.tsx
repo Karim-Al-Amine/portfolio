@@ -1,4 +1,4 @@
-import { Mail, Linkedin, Phone } from 'lucide-react';
+import { Mail, Phone } from 'lucide-react';
 
 const Footer = () => {
   return (
@@ -8,7 +8,7 @@ const Footer = () => {
           
           <div style={{ flex: '1 1 300px' }}>
             <a href="#home" style={{ fontSize: '2rem', fontWeight: 700, color: '#f8f9fa', display: 'inline-block', marginBottom: '1rem' }}>
-              KA<span style={{ color: '#6366f1' }}>.</span>
+              KA<span style={{ color: '#ffda76ff' }}>.</span>
             </a>
             <p style={{ color: '#6c757d', maxWidth: '300px' }}>
               Dedicated to supporting and inspiring through engaging instruction and efficient administrative support.
@@ -28,11 +28,11 @@ const Footer = () => {
                   <Phone size={18} color="var(--accent-primary)" /> +961 81-981-324
                 </span>
               </li>
-              <li>
+              {/* <li>
                 <a href="https://linkedin.com/in/karim-al-amine-b55510371" target="_blank" rel="noreferrer" style={{ display: 'flex', alignItems: 'center', gap: '0.75rem', color: '#adb5bd' }}>
                   <Linkedin size={18} color="var(--accent-primary)" /> LinkedIn Profile
                 </a>
-              </li>
+              </li> */}
             </ul>
           </div>
 
